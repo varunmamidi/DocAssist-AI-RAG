@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Generated vector databases
+chroma_db/
+vector_store/
+
+# Temporary uploads
+uploads/
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
